@@ -1,0 +1,14 @@
+Step-by-step checklist (copy/paste into your task tracker)
+
+    [ ] Create React project (TypeScript preferred) and set up tooling (Vite or CRA, ESLint/Prettier).
+    [ ] Render a minimal pendulum (pivot, rod, bob) with SVG (or Canvas).
+    [ ] Implement state for (\theta) (angle) and (\dot{\theta}) (angular velocity).
+    [ ] Add time integration (start with semi-implicit Euler, then upgrade to RK4).
+    [ ] Animate with requestAnimationFrame; keep a fixed simulation timestep (e.g., 1/120 s) for stability.
+    [ ] Add UI controls: length (L), gravity (g), damping (c), initial angle (\theta_0).
+    [ ] Display derived values: period (T \approx 2\pi\sqrt{L/g}) (small-angle), energy (E = m g L(1-\cos\theta) + \tfrac12 m(L\dot{\theta})^2) (use (m=1)).
+    [ ] Add drag-to-set angle (mouse/touch) and Pause/Reset.
+    [ ] Validate energy behavior (nearly constant when damping (c=0); decreasing when (c>0)).
+    [ ] Write a short README with screenshots and notes on physics & numerics.
+    [ ] (Stretch) Toggle small-angle vs full sine model; (Bonus) add double pendulum mode.
+
